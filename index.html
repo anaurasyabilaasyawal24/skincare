@@ -1,59 +1,133 @@
+<!DOCTYPE html>
 <html>
 <head>
+<title>Skincare Glowglowing</title>
+<meta charset="UTF-8">
+<meta name="viewport"content="width=device-width,initial-scale=1">
+
 <style>
-.dropbtn {
-  background-color: pink;
-  color: white;
-  padding: 16px;
-  font-size: 16px;
-  border: none;
-  cursor: pointer;
+	 *{box-sizing:border-box;}
+
+	 body {
+	 	font-family: Arial;
+	 	margin: 0;
+	 }
+
+	 header{
+	 	padding: 60px;
+	 	text-align: center;
+	 	background: lightpink;
+	 	color: deeppink;
+	 }
+	 .navbar {
+	 	display: flex;
+	 	background-color: lightblue;
+	 }
+	  .navbar a {
+	  	color: white;
+	  	padding: 14px 20px;
+	  	text-decoration: none;
+	  	text-align: center;
+	  }
+	  .navbar a:hover {
+	  	background-color: pink;
+	  	color: black;
+	  }
+	  .container {
+	  	display: flex;
+	  	flex-wrap: wrap;
+	  }
+
+	  .kiri {
+	  	flex: 25%;
+	  	background-color: lightsteelblue;
+	  	padding: 20px;
+	  }
+      
+      .kanan {
+      	flex: 25%;
+      	background-color: lightgoldenrodyellow;
+      	padding: 20px;
+      }
+	  .main {
+	  	width: 50%;
+	  	background-color: lightcyan;
+	  	padding: 20px;
+	  }
+
+	  .fakeimg {
+	  	background-color: lightpink;
+	  	width: 100%;
+	  	padding: 20px;
+	  	text-align: center;
+	  	color: white;
+	  }
+
+	  footer {
+	  	padding: 20px;
+	  	text-align: cemter;
+	  	background:#ddd;<
+	  }
+
+	  @media screen and (
+	  	max-width: 700px) {
+	  	.container,.navbar {
+	  		flex-direction: column;
+	  }
 }
 
-.dropdown {
-  position: relative;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: lightpink;
-  min-width: 200px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-}
-
-.dropdown-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-}
-
-.dropdown-content a:hover {
-  background-color: deeppink;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
-.dropdown:hover .dropbtn {
-  background-color: lightblue;
-}
 </style>
 </head>
 <body>
+	<header>
+		<h1>Skincare Glowglowing</h1>
+		<p>Smooth <b>Glowing</b>
+		cantik</p>
+	</header>
+	<div class="navbar">
+		<a href="#">Home</a>
+		<a href="#">Profile</a>
+		<a href="#">Product</a>
+		<a href="#">Tester</a>
+	</div>
 
-<h2>Dropdown Menu</h2>
-<p>arahkan kursor mouse ke tombol untuk membuka menu tarik dan turun.</p>
+	<div class="container">
 
-<div class="dropdown">
-  <button class="dropbtn">Dropdown Menu</button>
-  <div class="dropdown-content">
-  <a href="#">Link 1</a>
-  <a href="#">Link 2</a>
-  <a href="#">Link 3</a>
-  </div>
+		<div class="kiri">
+			<h2>Tentang</h2>
+			<h5>Skincare</h5>
+		<div class="fakeimg" style ="height: 200px;">image</div>
+	</div>
+
+	<div class="main">
+		<h2>facial wash</h2>
+		<h5>PT Indonesia, 24 oktober, 2025</h5>
+		<img src="facial wash.jpeg" width="200px">
+		<p>Fasion Wash Glowglowing adalah produk pembersih wajah yang membantu mengangkat kotoran, minyak dan debu pada kulit wajah.</p>
+
+	<br>
+
+	<h2>Cushion</h2>
+	<h5>PT Indonesia, 24 oktober, 2025</h5>
+	<img src="cushion.jpeg" width="200px">
+	<p> cushion Glowglowing adalah produk kecantikan yang membantu membuat wajah terlihat lebih cerah, halus, dan glowing.
+
+	</div>
+
+	
+
+
+      <div class="kanan">
+	  <h2>Tentang</h2>
+	  <h5>Skincare</h5>
+
+	<div class="fakeimg" style="height:200px;">Image</div>
+	</div>
+
 </div>
+
+<footer>
+	&copy;2026.Skincare.All.Beauty.
+</footer>
 </body>
 </html>
